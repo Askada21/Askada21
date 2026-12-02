@@ -1,5 +1,5 @@
 # Hi, I'm Daria Osypova 💻✨
-🎓 Second-year Data Science & AI student @ TU Dublin
+🎓 Second-year Data Science & AI student at TU Dublin
 
 🔎 Open to internship opportunities in Data Analytics and Software Development
 
