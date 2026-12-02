@@ -1,15 +1,25 @@
 # Hi, I'm Daria Osypova 💻✨
-🎓 Data Science & AI at Technological University Dublin <br>
-🛠 Interested in learning Python and SQL <br>
-💼 Currently looking for a Data Analyst internship in Ireland
+🎓 Second-year Data Science & AI student @ TU Dublin
+
+🔎 Open to internship opportunities in Data Analytics and Software Development
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/daria-osypova-31906a2aa)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gcdariaosypova@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/daria.ospv)
+
+</div>
 
 ## 🚀 About Me
-- Second-Year Bachelor’s student in Data Science & AI at Technological University Dublin
-- Aspiring Software Engineer
-- Presently developing my skills in Python, SQL
-- Previously worked with C, Java, JavaScript and HTML/CSS through academic and personal projects
-- Passionate about transforming data into actionable insights and creating meaningful digital solutions that solve real-world problems
-- Currently seeking opportunities to further develop my skills through internships, projects and collaborations with professionals in the technology industry
+- Second-year Data Science & Artificial Intelligence student at Technological University Dublin.
+- Interested in Data Analytics and Software Development.
+- Developing applications using Python and SQL.
+- Hands-on experience with PostgreSQL, MySQL, SQLite and MongoDB.
+- Experience in data analysis, data visualisation and interactive dashboard development.
+- International Quality Assurance internship experience at Visma Tech, Portugal.
+- Active participant in hackathons and collaborative technical projects.
+- Open to internships, collaborations and new learning opportunities.
 
 
 ## 📞 Contact Me:
@@ -68,12 +78,12 @@ Connect with me here! I'm open to new job opportunities and projects:
 
 
 
-## 🌐 Socials: 
+<!--  ## 🌐 Socials: 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin-in&logoColor=white)](https://linkedin.com/in/daria-osypova-31906a2aa)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gcdariaosypova@gmail.com) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/daria.ospv)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/daria.ospv)-->
 
-![Profile Views](https://komarev.com/ghpvc/?username=Askada21&color=blueviolet&style=flat-square&label=Profile+Views)
+<!-- ![Profile Views](https://komarev.com/ghpvc/?username=Askada21&color=blueviolet&style=flat-square&label=Profile+Views)-->
 <!-- HINTS: 🌸 r e s o u r c e s 🌸
 → My GitHub profile https://github.com/xsol05
 → Forrest Knight’s GitHub profile https://github.com/ForrestKnight
