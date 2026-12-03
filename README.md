@@ -12,7 +12,6 @@
 </div>
 
 ## 🚀 About Me
-- Second-year Data Science & Artificial Intelligence student at Technological University Dublin.
 - Interested in Data Analytics and Software Development.
 - Developing applications using Python and SQL.
 - Hands-on experience with PostgreSQL, MySQL, SQLite and MongoDB.
