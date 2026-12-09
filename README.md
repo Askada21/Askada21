@@ -44,7 +44,6 @@ Connect with me here! I'm open to new job opportunities and projects:
         <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
         <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" />
         <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" />
-        <img src="https://img.shields.io/badge/OOP-6E40C9?style=flat" />
       </p>
     </td>
     <td width="33%" valign="top">
