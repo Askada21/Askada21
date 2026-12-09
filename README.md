@@ -36,7 +36,7 @@ Connect with me here! I'm open to new job opportunities and projects:
   <tr>
     <td width="33%" valign="top">
       <h3>📦 Smart Inventory System</h3>
-      <p>An object-oriented Python application for retail inventory management and sales analytics. Features stockout risk classification, replenishment recommendations, interactive dashboards, PostgreSQL database integration and automated testing.</p>
+      <p>A Python-based application for retail inventory management and sales analytics. Features interactive dashboards, sales trend analysis, stockout risk assessment and automated replenishment recommendations to support data-driven inventory decisions. Includes PostgreSQL database integration and automated testing.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
@@ -46,7 +46,6 @@ Connect with me here! I'm open to new job opportunities and projects:
         <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" />
         <img src="https://img.shields.io/badge/OOP-6E40C9?style=flat" />
       </p>
-      <a href="https://github.com/Askada21/Smart_Inventory_System"><b>➜ View repository</b></a>
     </td>
     <td width="33%" valign="top">
       <h3>📊 Study Tracker</h3>
@@ -58,7 +57,6 @@ Connect with me here! I'm open to new job opportunities and projects:
         <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" />
         <img src="https://img.shields.io/badge/Tkinter-3776AB?style=flat" />
       </p>
-      <a href="https://github.com/Askada21/dcp-assignment"><b>➜ View repository</b></a>
     </td>
     <td width="33%" valign="top">
       <h3>🤖 Huawei TechArena</h3>
@@ -70,12 +68,22 @@ Connect with me here! I'm open to new job opportunities and projects:
         <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat" />
         <img src="https://img.shields.io/badge/Feature_Engineering-6E40C9?style=flat" />
       </p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Askada21/Smart_Inventory_System"><b>➜ View repository</b></a>
+    </td>
+    <td>
+      <a href="https://github.com/Askada21/dcp-assignment"><b>➜ View repository</b></a>
+    </td>
+    <td>
       <a href="https://github.com/Askada21/Huawei_Hackathon"><b>➜ View repository</b></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3>🍃 MongoDB Hackathon — TWorkspace</h3>
+      <h3>🍃 MongoDB Hackathon - TWorkspace</h3>
       <p>A collaborative web application developed during the MongoDB Student Builder Day at Dublin AI Week. Worked in a team of seven, contributing to quality assurance, functional testing and user experience improvements within a five-hour hackathon.</p>
       <p>
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
@@ -84,7 +92,6 @@ Connect with me here! I'm open to new job opportunities and projects:
         <img src="https://img.shields.io/badge/QA_Testing-2E7D32?style=flat" />
         <img src="https://img.shields.io/badge/UX-7952B3?style=flat" />
       </p>
-      <a href="https://workspace-ystq.onrender.com"><b>➜ View repository</b></a>
     </td>
     <td width="33%" valign="top">
       <h3>📚 Book Reservation System</h3>
@@ -96,12 +103,22 @@ Connect with me here! I'm open to new job opportunities and projects:
         <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
         <img src="https://img.shields.io/badge/Web_Security-2E7D32?style=flat" />
       </p>
-      <a href="https://github.com/Askada21/Book_Reservation_System-"><b>➜ View repository</b></a>
     </td>
     <td width="33%" valign="top">
     </td>
   </tr>
+  <tr>
+    <td>
+      <a href="https://workspace-ystq.onrender.com"><b>➜ View live demo</b></a>
+    </td>
+    <td>
+      <a href="https://github.com/Askada21/Book_Reservation_System-"><b>➜ View repository</b></a>
+    </td>
+    <td>
+    </td>
+  </tr>
 </table>
+
 
 
 
