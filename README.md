@@ -29,7 +29,80 @@ Connect with me here! I'm open to new job opportunities and projects:
 - **Academic Email:** [A00028295@myTUDublin.ie](mailto:A00028295@myTUDublin.ie)
 - **LinkedIn:** [Daria Osypova](https://www.linkedin.com/in/daria-osypova-31906a2aa/)
 
-<!-- Projects-->
+
+## 🚀 Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>📦 Smart Inventory System</h3>
+      <p>An object-oriented Python application for retail inventory management and sales analytics. Features stockout risk classification, replenishment recommendations, interactive dashboards, PostgreSQL database integration and automated testing.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" />
+        <img src="https://img.shields.io/badge/OOP-6E40C9?style=flat" />
+      </p>
+      <a href="https://github.com/Askada21/Smart_Inventory_System"><b>➜ View repository</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📊 Study Tracker</h3>
+      <p>A Python-based data analysis application for tracking and analysing study habits, productivity and sleep patterns. Includes data processing, SQLite database integration, exploratory data analysis, data visualisation and a desktop graphical user interface.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" />
+        <img src="https://img.shields.io/badge/Tkinter-3776AB?style=flat" />
+      </p>
+      <a href="https://github.com/Askada21/dcp-assignment"><b>➜ View repository</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🤖 Huawei TechArena</h3>
+      <p>A machine learning hackathon project focused on click-through rate (CTR) prediction using a dataset of approximately 6.87 million records. Applied data preprocessing, feature engineering, model optimisation and LightGBM, achieving an AUC score of 0.6125.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat" />
+        <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat" />
+        <img src="https://img.shields.io/badge/Feature_Engineering-6E40C9?style=flat" />
+      </p>
+      <a href="https://github.com/Askada21/Huawei_Hackathon"><b>➜ View repository</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🍃 MongoDB Hackathon — TWorkspace</h3>
+      <p>A collaborative web application developed during the MongoDB Student Builder Day at Dublin AI Week. Worked in a team of seven, contributing to quality assurance, functional testing and user experience improvements within a five-hour hackathon.</p>
+      <p>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black" />
+        <img src="https://img.shields.io/badge/QA_Testing-2E7D32?style=flat" />
+        <img src="https://img.shields.io/badge/UX-7952B3?style=flat" />
+      </p>
+      <a href="YOUR_MONGODB_REPOSITORY_URL"><b>➜ View repository</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📚 Book Reservation System</h3>
+      <p>A database-driven web application for managing book reservations. Features user registration, secure authentication, book search and filtering, pagination, availability tracking and reservation management. Implements prepared statements, CSRF protection and database transactions.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/Web_Security-2E7D32?style=flat" />
+      </p>
+      <a href="https://github.com/Askada21/Book_Reservation_System-"><b>➜ View repository</b></a>
+    </td>
+    <td width="33%" valign="top">
+    </td>
+  </tr>
+</table>
+
 
 
 
