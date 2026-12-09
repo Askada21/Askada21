@@ -14,7 +14,7 @@
 ## 🚀 About Me
 - Interested in Data Analytics and Software Development.
 - Developing applications using Python and SQL.
-- Hands-on experience with PostgreSQL, MySQL, SQLite and MongoDB.
+- Hands-on experience with PostgreSQL and SQLite.
 - Experience in data analysis, data visualisation and interactive dashboard development.
 - International Quality Assurance internship experience at Visma Tech, Portugal.
 - Active participant in hackathons and collaborative technical projects.
