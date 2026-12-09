@@ -84,7 +84,7 @@ Connect with me here! I'm open to new job opportunities and projects:
   <tr>
     <td width="33%" valign="top">
       <h3>🍃 MongoDB Hackathon - TWorkspace</h3>
-      <p>A collaborative web application developed during the MongoDB Student Builder Day at Dublin AI Week. Worked in a team of seven, contributing to quality assurance, functional testing and user experience improvements within a five-hour hackathon.</p>
+      <p>A temporary collaborative workspace designed for short-term events, meetings, workshops and hackathons. Features QR code and PIN-based access, real-time file and message sharing, MongoDB Atlas Search and Vector Search, and automatic data deletion upon workspace expiration. Developed as a team project during a five-hour MongoDB hackathon at Dublin AI Week, where I contributed to quality assurance (QA), functional testing and user experience improvements.</p>
       <p>
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
